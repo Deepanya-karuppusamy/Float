@@ -1,0 +1,17 @@
+.header{
+ text-align: center;
+ color: darkslategrey;
+}
+.img1{
+    float:left;
+}
+.img2{
+    
+    float: right;
+}
+.main{
+    border: 3px solid brown;
+}
+p{
+    color:coral;
+}
